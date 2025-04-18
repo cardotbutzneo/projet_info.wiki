@@ -18,4 +18,4 @@ Dps:
 100<pv<150 / 20<attaque<30 / 10<défense<20 / 10<agilité<20 / 10<vitesse<20
 
 Soutient:
-100<pv<175 / 10<attaque<20 / 0<défense<20 / 10<agilité<20 / 5<vitesse<15
+100<pv<150 / 10<attaque<20 / 0<défense<20 / 10<agilité<20 / 5<vitesse<15
